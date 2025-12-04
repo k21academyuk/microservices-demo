@@ -1,0 +1,18 @@
+{
+    "family": "weavedemo-user",
+    "containerDefinitions": [
+        {
+            "essential": true,
+            "image": "weaveworksdemos/user",
+            "memory": 256,
+            "name": "user",
+            "Environment": [
+              {
+                "Name": "ZIPKIN",
+                "Value": "http://zipkin:9411/api/v1/spans"
+              }
+	    ]
+
+        }
+    ]
+}
